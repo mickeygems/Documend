@@ -7,9 +7,6 @@ It leverages a **Retrieval-Augmented Generation (RAG)** pipeline to combine **se
 
 Built with **MLOps best practices** from day one, Documend ensures **testable, modular, and deployable code** — making it a strong foundation for AI-powered document analysis tools.
 
-## Live Demo
-
-Try it here: [documind.app](https://rag-research-paper.onrender.com)
 
 ## **Key Features**
 
