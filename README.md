@@ -1,18 +1,11 @@
-# **DocuMind**
-
-*Your Intelligent Research Paper Assistant — Powered by RAG & MLOps*
-
-![CI/CD](https://github.com/knight22-21/documind/actions/workflows/ci-cd.yaml/badge.svg)
-![License](https://img.shields.io/github/license/knight22-21/documind)
-![Built with FastAPI](https://img.shields.io/badge/Built%20with-FastAPI-009688)
-![Deployed on Render](https://img.shields.io/badge/Deployed-Render-6E44FF)
+# **DocuMend**
 
 ## **Overview**
 
-**DocuMind** is an open-source, full-stack AI assistant designed to make working with research papers effortless.
+
 It leverages a **Retrieval-Augmented Generation (RAG)** pipeline to combine **semantic search** with **LLM-based reasoning**, enabling accurate, context-rich responses with proper citations.
 
-Built with **MLOps best practices** from day one, DocuMind ensures **testable, modular, and deployable code** — making it a strong foundation for AI-powered document analysis tools.
+Built with **MLOps best practices** from day one, Documend ensures **testable, modular, and deployable code** — making it a strong foundation for AI-powered document analysis tools.
 
 ## Live Demo
 
@@ -91,8 +84,8 @@ Try it here: [documind.app](https://rag-research-paper.onrender.com)
 ## **Installation**
 
 ```bash
-git clone https://github.com/knight22-21/documind.git
-cd documind
+git clone https://github.com/mickeygems/Documend.git
+cd Documend
 pip install -r requirements.txt
 ```
 
@@ -122,8 +115,8 @@ Then open `http://127.0.0.1:8000`.
 ## **Run with Docker**
 
 ```bash
-docker build -t documind .
-docker run -p 8000:8000 documind
+docker build -t Documend .
+docker run -p 8000:8000 Documend
 ```
 
 ---
