@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+jinja2
+qdrant-client
+httpx
+python-dotenv
+huggingface_hub
+openai
+pytest
+reportlab
