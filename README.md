@@ -127,7 +127,4 @@ pytest --cov=backend --cov-report=term-missing
 ---
 
 
-## **License**
-
-MIT License © 2025 Krishna
 
